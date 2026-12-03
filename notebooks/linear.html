@@ -16,47 +16,56 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=36754332"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-BXYWD71FWS"></script>
     <script>
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
                 gtag('js', new Date());
                 gtag('config', 'G-BXYWD71FWS');
             </script>
@@ -66,6 +75,12 @@
     <script>
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
                 gtag('js', new Date());
                 gtag('config', 'G-BXYWD71FWS');
             </script>
@@ -73,6 +88,7 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks/linear';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="../_static/icon.png"/>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -80,34 +96,30 @@
     <link rel="prev" title="1.3. Pooling" href="pooling.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
       method="get">
@@ -115,7 +127,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -123,15 +134,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -140,7 +195,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -170,21 +226,17 @@
     
     
     <img src="../_static/logo.png" class="logo__image only-light" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>
-    <script>document.write(`<img src="../_static/logo.png" class="logo__image only-dark" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>`);</script>
+    <img src="../_static/logo.png" class="logo__image only-dark pst-js-only" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -208,9 +260,13 @@
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">1.4. Linear Layer</a></li>
 <li class="toctree-l2"><a class="reference internal" href="normalisation.html">1.5. Normalisation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="dropout.html">1.6. Dropout</a></li>
+<li class="toctree-l2"><a class="reference internal" href="residual.html">1.7. Residual (Skip) Connections</a></li>
+<li class="toctree-l2"><a class="reference internal" href="embeddings.html">1.8. Embeddings and Positional Information</a></li>
+<li class="toctree-l2"><a class="reference internal" href="attention.html">1.9. Attention</a></li>
+<li class="toctree-l2"><a class="reference internal" href="putting_together.html">1.10. Putting the Blocks Together</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="quick_start.html">2. Quick Start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="quick_start.html">2. Quick Start: Shape Detective</a></li>
 <li class="toctree-l1"><a class="reference internal" href="optimisation_learning.html">3. Optimisation and Learning</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="vision.html">4. Vision</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="image_classification.html">4.1. Image Classification</a></li>
@@ -302,9 +358,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -482,7 +543,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -496,25 +557,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -536,10 +589,20 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#convolutional-architectures">Convolutional Architectures</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#transformer-architectures">Transformer Architectures</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#discussion">Discussion</a></li>
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#preparation">0. Preparation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#from-scratch">1. From scratch</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-does-one-output-unit-want">2. What does one output unit “want”?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#shapes-only-the-last-dimension-changes">3. Shapes: only the last dimension changes</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flattening-feature-maps">Flattening feature maps</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#linear-versus-convolutional">4. Linear versus convolutional</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#multilayer-perceptron-mlp">5. Multilayer perceptron (MLP)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-bit-of-history">6. A bit of history</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#test-yourself">Test yourself</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#references">References</a></li>
 </ul>
             </nav>
         </div>
@@ -553,90 +616,236 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="linear-layer">
 <h1>1.4. Linear Layer<a class="headerlink" href="#linear-layer" title="Link to this heading">#</a></h1>
-<p>A <strong>linear layer</strong> (also known as a <strong>fully connected</strong> or <strong>dense</strong> layer) applies an affine transformation to the input data, transforming it linearly. This transformation can be represented mathematically as:</p>
-<p><span class="math notranslate nohighlight">\(
-y = xA^T + b
-\)</span></p>
-<p>where:</p>
+<p>A <strong>linear layer</strong> (also called a <strong>fully connected</strong> or <strong>dense</strong> layer) computes every output as a
+weighted sum of <strong>all</strong> inputs, plus a bias:</p>
+<div class="math notranslate nohighlight">
+\[y = Wx + b\]</div>
+<p><img alt="A linear layer with four inputs and three outputs, drawn both as a network and as a matrix multiplication." src="../_images/linear_layer.png" /></p>
 <ul class="simple">
-<li><p><span class="math notranslate nohighlight">\(x\)</span> is the input,</p></li>
-<li><p><span class="math notranslate nohighlight">\(A\)</span> represents the layer’s weights,</p></li>
-<li><p>and <span class="math notranslate nohighlight">\(b\)</span> is the bias term.</p></li>
+<li><p><span class="math notranslate nohighlight">\(x\)</span> is the input vector,</p></li>
+<li><p><span class="math notranslate nohighlight">\(W\)</span> are the <strong>weights</strong>: one row per output,</p></li>
+<li><p><span class="math notranslate nohighlight">\(b\)</span> is the <strong>bias</strong>: one value per output.</p></li>
 </ul>
-<p>The linear layer is a foundational component in neural networks and is often used to map higher-dimensional data into a lower-dimensional space, such as for final classification outputs.</p>
-<section id="convolutional-architectures">
-<h2>Convolutional Architectures<a class="headerlink" href="#convolutional-architectures" title="Link to this heading">#</a></h2>
-<p>In traditional CNN architectures, such as AlexNet and VGG, linear layers are typically found at the end of the network. After a series of convolutional layers, which extract features from the input data, the network often includes a few fully connected layers to interpret these features and make predictions. In AlexNet and VGG, the last three layers are fully connected and are responsible for the final classification.</p>
-<p>In more recent architectures like <strong>ResNet</strong>, linear layers are less prominent, with only the final classification layer being linear. This final layer maps the network’s feature space to the required output nodes—e.g., for ImageNet, the linear layer provides outputs for 1,000 different classes. This makes the network more efficient by focusing most of the computation on convolutional layers, while the linear layer simply provides the final output mapping.</p>
-<p>Let’s see an example:</p>
+<p>(The PyTorch documentation writes <span class="math notranslate nohighlight">\(y = xA^T + b\)</span>, which is the same thing with <span class="math notranslate nohighlight">\(x\)</span> stored as a row.)</p>
+<p>Strictly speaking, a transformation with a bias is called <strong>affine</strong>, but everybody says “linear”.</p>
+<div class="tip admonition">
+<p class="admonition-title">By the end of this notebook you can</p>
+<ul class="simple">
+<li><p>implement a linear layer yourself;</p></li>
+<li><p>count its parameters;</p></li>
+<li><p>apply it to inputs with many dimensions, as transformers do;</p></li>
+<li><p>explain the difference between a linear layer and a convolution.</p></li>
+</ul>
+</div>
+<div class="note admonition">
+<p class="admonition-title">A link to the brain</p>
+<p>Each output unit is like a neuron that reads out a whole population through its
+synaptic weights. Neuroscientists do the same when they train a <strong>linear decoder</strong> on recorded brain
+activity, and we will use this idea to look inside networks in
+<a class="reference internal" href="linear_classifier_probe.html"><span class="std std-doc">linear classifier probing</span></a>.</p>
+</div>
+<section id="preparation">
+<h2>0. Preparation<a class="headerlink" href="#preparation" title="Link to this heading">#</a></h2>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Import necessary components from PyTorch</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">pyplot</span> <span class="k">as</span> <span class="n">plt</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">torch</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">torch</span><span class="w"> </span><span class="kn">import</span> <span class="n">nn</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="from-scratch">
+<h2>1. From scratch<a class="headerlink" href="#from-scratch" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">torch</span><span class="o">.</span><span class="n">manual_seed</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="n">layer</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="n">in_features</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">out_features</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">x</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">tensor</span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">])</span>
 
-<span class="c1"># Define a linear layer with 2048 input features and 1000 output features</span>
-<span class="c1"># This example simulates a final classification layer mapping 2048 features to 1000 classes</span>
-<span class="n">linear_layer</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="mi">2048</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"weight:"</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">layer</span><span class="o">.</span><span class="n">weight</span><span class="o">.</span><span class="n">shape</span><span class="p">),</span> <span class="s2">" bias:"</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">layer</span><span class="o">.</span><span class="n">bias</span><span class="o">.</span><span class="n">shape</span><span class="p">))</span>
 
-<span class="c1"># Create a simulated input tensor of size (128, 2048), where 128 represents batch size</span>
-<span class="c1"># and 2048 represents the feature vector length for each input</span>
-<span class="n">simulated_input</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="mi">2048</span><span class="p">)</span>
-
-<span class="c1"># Apply the linear transformation to the simulated input</span>
-<span class="n">output</span> <span class="o">=</span> <span class="n">linear_layer</span><span class="p">(</span><span class="n">simulated_input</span><span class="p">)</span>
-
-<span class="c1"># Print the output shape to verify the transformation result</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Output size:&quot;</span><span class="p">,</span> <span class="n">output</span><span class="o">.</span><span class="n">size</span><span class="p">())</span>  <span class="c1"># Expected shape: (128, 1000)</span>
+<span class="n">ours</span> <span class="o">=</span> <span class="n">layer</span><span class="o">.</span><span class="n">weight</span> <span class="o">@</span> <span class="n">x</span> <span class="o">+</span> <span class="n">layer</span><span class="o">.</span><span class="n">bias</span>       <span class="c1"># @ is matrix multiplication</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"by hand:  "</span><span class="p">,</span> <span class="n">ours</span><span class="o">.</span><span class="n">detach</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"nn.Linear:"</span><span class="p">,</span> <span class="n">layer</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="o">.</span><span class="n">detach</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Parameters:"</span><span class="p">,</span> <span class="nb">sum</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">numel</span><span class="p">()</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">layer</span><span class="o">.</span><span class="n">parameters</span><span class="p">()),</span> <span class="s2">"= 4*3 weights + 3 biases"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Output size: torch.Size([128, 1000])
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>weight: (3, 4)  bias: (3,)
+by hand:   tensor([-2.6514,  1.3005, -0.8323])
+nn.Linear: tensor([-2.6514,  1.3005, -0.8323])
+Parameters: 15 = 4*3 weights + 3 biases
 </pre></div>
 </div>
 </div>
 </div>
-<p>In this example:</p>
-<ul class="simple">
-<li><p>We define a linear layer with <strong>2,048 input features</strong> and <strong>1,000 output features</strong>, which could represent a typical setup for a classification task on a dataset with 1,000 classes.</p></li>
-<li><p>We simulate an input batch of size 128, where each item has 2,048 features.</p></li>
-<li><p>The layer transforms this input into an output of shape (128, 1,000), showing how each input is mapped to 1,000 possible output classes.</p></li>
-</ul>
 </section>
-<section id="transformer-architectures">
-<h2>Transformer Architectures<a class="headerlink" href="#transformer-architectures" title="Link to this heading">#</a></h2>
-<p>Transformer models, such as BERT and Vision Transformers (ViTs), make extensive use of <strong>linear layers</strong> within their architecture, especially within the <strong>Multilayer Perceptron (MLP)</strong> components. These linear layers are integral in projecting features to higher or lower dimensions, which supports tasks like attention mechanisms, information integration, and classification. We’ll explore these aspects in greater depth in the upcoming chapter focused on transformer architectures.</p>
-<p>For now, let’s walk through a simple example to see how an MLP can be implemented in PyTorch. In this example, we’ll use dimensions similar to those in the ViT architecture, where inputs of size 768 are mapped to 3072 dimensions in the hidden layer.</p>
+<section id="what-does-one-output-unit-want">
+<h2>2. What does one output unit “want”?<a class="headerlink" href="#what-does-one-output-unit-want" title="Link to this heading">#</a></h2>
+<p>Each row of <span class="math notranslate nohighlight">\(W\)</span> is a <strong>template</strong>. The weighted sum (a dot product) is large when the input points in the
+same direction as the template.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Import necessary libraries</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">torch</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">torch</span><span class="w"> </span><span class="kn">import</span> <span class="n">nn</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">template</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">tensor</span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">])</span>
 
-<span class="c1"># Define the Multilayer Perceptron (MLP) class</span>
-<span class="k">class</span><span class="w"> </span><span class="nc">MLP</span><span class="p">(</span><span class="n">nn</span><span class="o">.</span><span class="n">Module</span><span class="p">):</span>
-    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">inp</span> <span class="ow">in</span> <span class="p">[(</span><span class="s1">'matches the template'</span><span class="p">,</span> <span class="n">template</span><span class="p">),</span>
+                  <span class="p">(</span><span class="s1">'unrelated to it'</span><span class="p">,</span> <span class="n">torch</span><span class="o">.</span><span class="n">tensor</span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">])),</span>
+                  <span class="p">(</span><span class="s1">'opposite to it'</span><span class="p">,</span> <span class="o">-</span><span class="n">template</span><span class="p">)]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">:</span><span class="s2">22s</span><span class="si">}</span><span class="s2"> response = </span><span class="si">{</span><span class="n">torch</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">template</span><span class="p">,</span><span class="w"> </span><span class="n">inp</span><span class="p">)</span><span class="o">.</span><span class="n">item</span><span class="p">()</span><span class="si">:</span><span class="s2">+.0f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>matches the template   response = +4
+unrelated to it        response = +0
+opposite to it         response = -4
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="shapes-only-the-last-dimension-changes">
+<h2>3. Shapes: only the last dimension changes<a class="headerlink" href="#shapes-only-the-last-dimension-changes" title="Link to this heading">#</a></h2>
+<p>In a CNN a linear layer usually receives a batch of feature vectors. For example, ResNet-50 ends with
+2,048 features per image, which are mapped to the 1,000 classes of ImageNet.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">classifier</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="mi">2048</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+<span class="n">features</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="mi">2048</span><span class="p">)</span>               <span class="c1"># a batch of 128 images</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">features</span><span class="o">.</span><span class="n">shape</span><span class="p">),</span> <span class="s1">'-&gt;'</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">classifier</span><span class="p">(</span><span class="n">features</span><span class="p">)</span><span class="o">.</span><span class="n">shape</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Parameters: </span><span class="si">{</span><span class="nb">sum</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">numel</span><span class="p">()</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="n">classifier</span><span class="o">.</span><span class="n">parameters</span><span class="p">())</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(128, 2048) -&gt; (128, 1000)
+Parameters: 2,049,000
+</pre></div>
+</div>
+</div>
+</div>
+<p>More generally, <code class="docutils literal notranslate"><span class="pre">nn.Linear</span></code> works on the <strong>last dimension</strong> and leaves all others alone. In a transformer
+the input has the shape <code class="docutils literal notranslate"><span class="pre">(batch,</span> <span class="pre">tokens,</span> <span class="pre">features)</span></code>, and the <em>same</em> layer is applied to every token
+independently.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">tokens</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">197</span><span class="p">,</span> <span class="mi">768</span><span class="p">)</span>               <span class="c1"># 8 images, 197 tokens each, 768 features per token</span>
+<span class="n">project</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="mi">768</span><span class="p">,</span> <span class="mi">64</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">tokens</span><span class="o">.</span><span class="n">shape</span><span class="p">),</span> <span class="s1">'-&gt;'</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">project</span><span class="p">(</span><span class="n">tokens</span><span class="p">)</span><span class="o">.</span><span class="n">shape</span><span class="p">))</span>
+
+<span class="n">one_token_alone</span> <span class="o">=</span> <span class="n">project</span><span class="p">(</span><span class="n">tokens</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">5</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Token 5 gives the same result on its own:"</span><span class="p">,</span>
+      <span class="n">torch</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">project</span><span class="p">(</span><span class="n">tokens</span><span class="p">)[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">5</span><span class="p">],</span> <span class="n">one_token_alone</span><span class="p">,</span> <span class="n">atol</span><span class="o">=</span><span class="mf">1e-5</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(8, 197, 768) -&gt; (8, 197, 64)
+Token 5 gives the same result on its own: True
+</pre></div>
+</div>
+</div>
+</div>
+<section id="flattening-feature-maps">
+<h3>Flattening feature maps<a class="headerlink" href="#flattening-feature-maps" title="Link to this heading">#</a></h3>
+<p>To feed feature maps of shape <code class="docutils literal notranslate"><span class="pre">(batch,</span> <span class="pre">channels,</span> <span class="pre">height,</span> <span class="pre">width)</span></code> into a linear layer, we have to turn them
+into vectors. There are two common ways, with very different parameter counts.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">feature_maps</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">256</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">6</span><span class="p">)</span>
+
+<span class="n">flatten_head</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Sequential</span><span class="p">(</span><span class="n">nn</span><span class="o">.</span><span class="n">Flatten</span><span class="p">(),</span> <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="mi">256</span> <span class="o">*</span> <span class="mi">6</span> <span class="o">*</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">1000</span><span class="p">))</span>      <span class="c1"># AlexNet style</span>
+<span class="n">pooled_head</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Sequential</span><span class="p">(</span><span class="n">nn</span><span class="o">.</span><span class="n">AdaptiveAvgPool2d</span><span class="p">(</span><span class="mi">1</span><span class="p">),</span> <span class="n">nn</span><span class="o">.</span><span class="n">Flatten</span><span class="p">(),</span> <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="mi">256</span><span class="p">,</span> <span class="mi">1000</span><span class="p">))</span>  <span class="c1"># ResNet style</span>
+
+<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">head</span> <span class="ow">in</span> <span class="p">[(</span><span class="s1">'flatten'</span><span class="p">,</span> <span class="n">flatten_head</span><span class="p">),</span> <span class="p">(</span><span class="s1">'global pooling'</span><span class="p">,</span> <span class="n">pooled_head</span><span class="p">)]:</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">numel</span><span class="p">()</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">head</span><span class="o">.</span><span class="n">parameters</span><span class="p">())</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">:</span><span class="s2">15s</span><span class="si">}</span><span class="s2"> output </span><span class="si">{</span><span class="nb">tuple</span><span class="p">(</span><span class="n">head</span><span class="p">(</span><span class="n">feature_maps</span><span class="p">)</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2"> parameters"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>flatten         output (1, 1000), 9,217,000 parameters
+global pooling  output (1, 1000), 257,000 parameters
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="linear-versus-convolutional">
+<h2>4. Linear versus convolutional<a class="headerlink" href="#linear-versus-convolutional" title="Link to this heading">#</a></h2>
+<p>A convolution is a <strong>special, restricted</strong> linear layer: each output only connects to a small window
+(<strong>local connectivity</strong>), and all windows use the same weights (<strong>weight sharing</strong>). Look at the
+difference in size for an input of just 3×64×64 and an output of 16×64×64:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">conv</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Conv2d</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="n">kernel_size</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">padding</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">conv_params</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">numel</span><span class="p">()</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">conv</span><span class="o">.</span><span class="n">parameters</span><span class="p">())</span>
+
+<span class="n">inputs</span><span class="p">,</span> <span class="n">outputs</span> <span class="o">=</span> <span class="mi">3</span> <span class="o">*</span> <span class="mi">64</span> <span class="o">*</span> <span class="mi">64</span><span class="p">,</span> <span class="mi">16</span> <span class="o">*</span> <span class="mi">64</span> <span class="o">*</span> <span class="mi">64</span>
+<span class="n">linear_params</span> <span class="o">=</span> <span class="n">inputs</span> <span class="o">*</span> <span class="n">outputs</span> <span class="o">+</span> <span class="n">outputs</span>        <span class="c1"># computed, not created: it would not fit in memory!</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Convolution : </span><span class="si">{</span><span class="n">conv_params</span><span class="si">:</span><span class="s2">&gt;15,</span><span class="si">}</span><span class="s2"> parameters"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Linear      : </span><span class="si">{</span><span class="n">linear_params</span><span class="si">:</span><span class="s2">&gt;15,</span><span class="si">}</span><span class="s2"> parameters  (~</span><span class="si">{</span><span class="n">linear_params</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">1e9</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> GB as 32-bit floats)"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Convolution :             448 parameters
+Linear      :     805,371,904 parameters  (~3.2 GB as 32-bit floats)
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="multilayer-perceptron-mlp">
+<h2>5. Multilayer perceptron (MLP)<a class="headerlink" href="#multilayer-perceptron-mlp" title="Link to this heading">#</a></h2>
+<p>Two or more linear layers with an <a class="reference internal" href="activation_function.html"><span class="std std-doc">activation function</span></a> in between form an
+<strong>MLP</strong>. The activation is essential: without it the layers collapse into one.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">7</span><span class="p">),</span> <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="n">x</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+
+<span class="c1"># one single layer that does exactly what a followed by b does</span>
+<span class="n">combined</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="k">with</span> <span class="n">torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">():</span>
+    <span class="n">combined</span><span class="o">.</span><span class="n">weight</span><span class="o">.</span><span class="n">copy_</span><span class="p">(</span><span class="n">b</span><span class="o">.</span><span class="n">weight</span> <span class="o">@</span> <span class="n">a</span><span class="o">.</span><span class="n">weight</span><span class="p">)</span>
+    <span class="n">combined</span><span class="o">.</span><span class="n">bias</span><span class="o">.</span><span class="n">copy_</span><span class="p">(</span><span class="n">b</span><span class="o">.</span><span class="n">weight</span> <span class="o">@</span> <span class="n">a</span><span class="o">.</span><span class="n">bias</span> <span class="o">+</span> <span class="n">b</span><span class="o">.</span><span class="n">bias</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Two linear layers == one linear layer:"</span><span class="p">,</span> <span class="n">torch</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">b</span><span class="p">(</span><span class="n">a</span><span class="p">(</span><span class="n">x</span><span class="p">)),</span> <span class="n">combined</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">atol</span><span class="o">=</span><span class="mf">1e-5</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Two linear layers == one linear layer: True
+</pre></div>
+</div>
+</div>
+</div>
+<p>Every transformer block contains an MLP. In the Vision Transformer (ViT-Base), each token is expanded
+from 768 to 3,072 features, passed through a GELU, and projected back to 768.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">MLP</span><span class="p">(</span><span class="n">nn</span><span class="o">.</span><span class="n">Module</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dim</span><span class="o">=</span><span class="mi">768</span><span class="p">,</span> <span class="n">hidden_dim</span><span class="o">=</span><span class="mi">3072</span><span class="p">):</span>
         <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">()</span>
-        
-        <span class="c1"># Define a sequential layer stack</span>
-        <span class="c1"># This architecture follows the ViT (Vision Transformer) structure with:</span>
-        <span class="c1"># - An input layer mapping 768 nodes to a hidden layer with 3072 nodes</span>
-        <span class="c1"># - A ReLU activation function introducing non-linearity</span>
-        <span class="c1"># - An output layer that returns to the original 768 nodes</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">layers</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Sequential</span><span class="p">(</span>
-            <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="mi">768</span><span class="p">,</span> <span class="mi">3072</span><span class="p">,</span> <span class="n">bias</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>  <span class="c1"># Linear layer with bias term</span>
-            <span class="n">nn</span><span class="o">.</span><span class="n">ReLU</span><span class="p">(),</span>                       <span class="c1"># ReLU activation to introduce non-linearity</span>
-            <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="mi">3072</span><span class="p">,</span> <span class="mi">768</span><span class="p">,</span> <span class="n">bias</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>  <span class="c1"># Linear layer returning to 768 dimensions</span>
+            <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="n">dim</span><span class="p">,</span> <span class="n">hidden_dim</span><span class="p">),</span>   <span class="c1"># expand</span>
+            <span class="n">nn</span><span class="o">.</span><span class="n">GELU</span><span class="p">(),</span>                    <span class="c1"># non-linearity</span>
+            <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="n">hidden_dim</span><span class="p">,</span> <span class="n">dim</span><span class="p">),</span>   <span class="c1"># project back</span>
         <span class="p">)</span>
 
-    <span class="c1"># Define the forward pass of the MLP</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">forward</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
-        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">layers</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>  <span class="c1"># Apply the sequential layers to input x</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">layers</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
 
-<span class="c1"># Instantiate the MLP model</span>
-<span class="n">MLP_model</span> <span class="o">=</span> <span class="n">MLP</span><span class="p">()</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">MLP_model</span><span class="p">)</span>  <span class="c1"># Display the model structure</span>
+<span class="n">mlp</span> <span class="o">=</span> <span class="n">MLP</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">mlp</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Parameters: </span><span class="si">{</span><span class="nb">sum</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">numel</span><span class="p">()</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="n">mlp</span><span class="o">.</span><span class="n">parameters</span><span class="p">())</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">tuple</span><span class="p">(</span><span class="n">tokens</span><span class="o">.</span><span class="n">shape</span><span class="p">),</span> <span class="s1">'-&gt;'</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">mlp</span><span class="p">(</span><span class="n">tokens</span><span class="p">)</span><span class="o">.</span><span class="n">shape</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -644,27 +853,66 @@ y = xA^T + b
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>MLP(
   (layers): Sequential(
     (0): Linear(in_features=768, out_features=3072, bias=True)
-    (1): ReLU()
+    (1): GELU(approximate='none')
     (2): Linear(in_features=3072, out_features=768, bias=True)
   )
 )
+Parameters: 4,722,432
+(8, 197, 768) -&gt; (8, 197, 768)
 </pre></div>
 </div>
 </div>
 </div>
-<p>In this <strong>MLP</strong> example:</p>
-<ul class="simple">
-<li><p>The first linear layer expands the input from 768 dimensions to 3072 dimensions.</p></li>
-<li><p>The <strong>ReLU activation</strong> introduces a non-linearity, allowing the network to model more complex relationships.</p></li>
-<li><p>The final layer reduces the dimensionality back to 768, ensuring compatibility with the input’s original size if needed for later processing in the transformer model.</p></li>
-</ul>
-<p>This basic MLP structure demonstrates how transformers manage feature transformations within their architectures. We’ll explore transformers and their role in detail in later sections.</p>
+<p>Returning to 768 features matters: it lets us <strong>add</strong> the output of the MLP to its input with a
+<a class="reference internal" href="residual.html"><span class="std std-doc">residual connection</span></a>.</p>
 </section>
-<section id="discussion">
-<h2>Discussion<a class="headerlink" href="#discussion" title="Link to this heading">#</a></h2>
-<p>The remarkable success of artificial neural networks today can be traced back to foundational ideas from the early days of computational modelling. This journey began with the <strong>perceptron</strong>, developed by <a class="reference external" href="https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/a/27637/files/2016/03/rosenblatt-1957.pdf">Frank Rosenblatt in 1957</a>. Rosenblatt’s perceptron was one of the first models that could learn to distinguish patterns through a simple linear transformation. This development represented a breakthrough by introducing the concept of a learning algorithm based on data.</p>
-<p>The perceptron’s limitations, however, restricted it to solving only linearly separable problems. This led to further innovations in neural modelling, including the <strong>multilayer perceptron (MLP)</strong>, proposed by Ivakhnenko and Lapa. The MLP uses multiple layers of perceptrons with non-linear activation functions, allowing networks to solve more complex, non-linear problems by learning intricate patterns in data.</p>
-<p>For an in-depth historical perspective, we recommend reading <a class="reference external" href="https://arxiv.org/pdf/2212.11279">The Road to Modern AI</a>, which covers the milestones that have shaped artificial intelligence into what we see today. This document highlights how each step in neural network development, from Rosenblatt’s perceptron to contemporary deep learning models, has contributed to our current capabilities in AI.</p>
+<section id="a-bit-of-history">
+<h2>6. A bit of history<a class="headerlink" href="#a-bit-of-history" title="Link to this heading">#</a></h2>
+<p>The <strong>perceptron</strong>, introduced by <a class="reference external" href="https://doi.org/10.1037/h0042519">Frank Rosenblatt in 1958</a>, was a
+single layer of learned weights followed by a threshold. A single layer can only separate classes with a
+straight boundary (it cannot even solve XOR). Overcoming this takes hidden layers with non-linearities.
+Work on training such multilayer networks goes back to the 1960s, for example by
+Ivakhnenko and Lapa, and backpropagation (<a class="reference external" href="https://doi.org/10.1038/323533a0">Rumelhart et al., 1986</a>) made it practical on a large scale. For an in-depth history,
+see <a class="reference external" href="https://arxiv.org/abs/2212.11279">Annotated History of Modern AI and Deep Learning</a>.</p>
+</section>
+<section id="test-yourself">
+<h2>Test yourself<a class="headerlink" href="#test-yourself" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>How many parameters does <code class="docutils literal notranslate"><span class="pre">nn.Linear(512,</span> <span class="pre">10)</span></code> have? And with <code class="docutils literal notranslate"><span class="pre">bias=False</span></code>?</p></li>
+<li><p>What is the output shape of <code class="docutils literal notranslate"><span class="pre">nn.Linear(384,</span> <span class="pre">100)</span></code> for an input of shape <code class="docutils literal notranslate"><span class="pre">(2,</span> <span class="pre">50,</span> <span class="pre">384)</span></code>?</p></li>
+<li><p>You shuffle the pixels of all training and test images in the same random way. Which is hurt more,
+an MLP or a CNN?</p></li>
+</ol>
+<details>
+<summary><b>Show the answers</b></summary>
+<ol class="arabic simple">
+<li><p>512 × 10 + 10 = 5,130, or 5,120 without the bias.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">(2,</span> <span class="pre">50,</span> <span class="pre">100)</span></code>.</p></li>
+<li><p>The CNN. For an MLP the order of the inputs makes no difference to what it can learn. A CNN relies on
+neighbouring pixels being related, and that structure is destroyed.</p></li>
+</ol>
+</details>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>A linear layer computes <span class="math notranslate nohighlight">\(y = Wx + b\)</span>: every output is a weighted sum of <strong>all</strong> inputs. It has
+<code class="docutils literal notranslate"><span class="pre">in_features</span> <span class="pre">×</span> <span class="pre">out_features</span> <span class="pre">+</span> <span class="pre">out_features</span></code> parameters.</p></li>
+<li><p>Each row of <span class="math notranslate nohighlight">\(W\)</span> is a <strong>template</strong>: the output is large when the input resembles it.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">nn.Linear</span></code> works on the <strong>last dimension</strong> only, so a transformer applies the same layer to every token.</p></li>
+<li><p>A convolution is a linear layer restricted to <strong>local connections</strong> with <strong>shared weights</strong>, and
+therefore has far fewer parameters.</p></li>
+<li><p>Stacked linear layers need an activation function in between: together they form an <strong>MLP</strong>.</p></li>
+</ul>
+</section>
+<section id="references">
+<h2>References<a class="headerlink" href="#references" title="Link to this heading">#</a></h2>
+<p>If you want to go deeper:</p>
+<ul class="simple">
+<li><p>Goodfellow, I., Bengio, Y., &amp; Courville, A. (2016). <em>Deep Learning</em>. MIT Press. Chapter 6, “Deep Feedforward Networks”. <a class="reference external" href="https://www.deeplearningbook.org/contents/mlp.html">link</a></p></li>
+<li><p>Rosenblatt, F. (1958). The perceptron: A probabilistic model for information storage and organization in the brain. <em>Psychological Review</em>. <a class="reference external" href="https://doi.org/10.1037/h0042519">doi:10.1037/h0042519</a></p></li>
+<li><p>Rumelhart, D. E., Hinton, G. E., &amp; Williams, R. J. (1986). Learning representations by back-propagating errors. <em>Nature</em>. <a class="reference external" href="https://doi.org/10.1038/323533a0">doi:10.1038/323533a0</a></p></li>
+</ul>
 </section>
 </section>
 
@@ -723,18 +971,30 @@ y = xA^T + b
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#convolutional-architectures">Convolutional Architectures</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#transformer-architectures">Transformer Architectures</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#discussion">Discussion</a></li>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#preparation">0. Preparation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#from-scratch">1. From scratch</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-does-one-output-unit-want">2. What does one output unit “want”?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#shapes-only-the-last-dimension-changes">3. Shapes: only the last dimension changes</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flattening-feature-maps">Flattening feature maps</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#linear-versus-convolutional">4. Linear versus convolutional</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#multilayer-perceptron-mlp">5. Multilayer perceptron (MLP)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-bit-of-history">6. A bit of history</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#test-yourself">Test yourself</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#references">References</a></li>
 </ul>
   </nav></div>
 
@@ -759,7 +1019,7 @@ By Arash Akbarinia
 
   <p class="copyright">
     
-      © Copyright 2024.
+      © Copyright 2023-2026.
       <br/>
     
   </p>
@@ -783,8 +1043,8 @@ By Arash Akbarinia
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

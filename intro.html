@@ -16,47 +16,56 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=36754332"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-BXYWD71FWS"></script>
     <script>
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
                 gtag('js', new Date());
                 gtag('config', 'G-BXYWD71FWS');
             </script>
@@ -66,6 +75,12 @@
     <script>
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
                 gtag('js', new Date());
                 gtag('config', 'G-BXYWD71FWS');
             </script>
@@ -73,40 +88,37 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'intro';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="_static/icon.png"/>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="0. Environment Setup" href="markdowns/environment_setup.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -114,7 +126,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -122,15 +133,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -141,7 +196,8 @@
       
         
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -171,21 +227,17 @@
     
     
     <img src="_static/logo.png" class="logo__image only-light" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>
-    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>`);</script>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -209,9 +261,13 @@
 <li class="toctree-l2"><a class="reference internal" href="notebooks/linear.html">1.4. Linear Layer</a></li>
 <li class="toctree-l2"><a class="reference internal" href="notebooks/normalisation.html">1.5. Normalisation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="notebooks/dropout.html">1.6. Dropout</a></li>
+<li class="toctree-l2"><a class="reference internal" href="notebooks/residual.html">1.7. Residual (Skip) Connections</a></li>
+<li class="toctree-l2"><a class="reference internal" href="notebooks/embeddings.html">1.8. Embeddings and Positional Information</a></li>
+<li class="toctree-l2"><a class="reference internal" href="notebooks/attention.html">1.9. Attention</a></li>
+<li class="toctree-l2"><a class="reference internal" href="notebooks/putting_together.html">1.10. Putting the Blocks Together</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="notebooks/quick_start.html">2. Quick Start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="notebooks/quick_start.html">2. Quick Start: Shape Detective</a></li>
 <li class="toctree-l1"><a class="reference internal" href="notebooks/optimisation_learning.html">3. Optimisation and Learning</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="notebooks/vision.html">4. Vision</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="notebooks/image_classification.html">4.1. Image Classification</a></li>
@@ -303,9 +359,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -452,7 +513,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -466,25 +527,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -506,7 +559,11 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-you-will-learn">What you will learn</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#is-this-book-for-you">Is this book for you?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#where-to-start">Where to start</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-map-of-the-book">The map of the book</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#table-of-contents">Table of contents</a><ul class="nav section-nav flex-column">
 </ul>
 </li>
@@ -528,31 +585,109 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="welcome">
 <h1>Welcome<a class="headerlink" href="#welcome" title="Link to this heading">#</a></h1>
-<p>Welcome to this Jupyter Book on deep learning, designed for students from all around the
-world. The content covers a broad spectrum of deep learning topics, starting from foundational
-principles and gradually advancing to more complex applications. Originally developed for the deep
-learning course in the <a class="reference external" href="https://www.uni-giessen.de/de/studium/studienangebot/master/mbb?set_language=de">Brain and Behaviour Master’s programme</a>
-at <a class="reference external" href="https://www.uni-giessen.de/jlyou/en/index.html">Justus-Liebig University of Giessen</a>,
-this material is not only tailored for Experimental Psychologists* and <em>Cognitive
-Neuroscientists</em> but is also suitable for anyone interested in deep learning. Whether you are new to
-the field or looking to deepen your understanding, this book offers valuable insights and practical
-examples to enhance your learning experience.</p>
+<p>This is a hands-on introduction to <strong>deep learning</strong>. It starts with the smallest ingredients of a neural
+network and builds step by step towards modern architectures and applications. Every concept comes with
+code that you can run, change and break.</p>
+<p>The book was developed for the deep learning course of the
+<a class="reference external" href="https://www.uni-giessen.de/de/studium/studienangebot/master/mbb?set_language=de">Brain and Behaviour Master’s programme</a>
+at <a class="reference external" href="https://www.uni-giessen.de/jlyou/en/index.html">Justus-Liebig University of Giessen</a>. Some examples
+are therefore chosen with <em>Experimental Psychologists</em> and <em>Cognitive Neuroscientists</em> in mind, but the
+material is for <strong>anyone who wants to learn deep learning</strong>.</p>
+<section id="what-you-will-learn">
+<h2>What you will learn<a class="headerlink" href="#what-you-will-learn" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>to understand <strong>every layer</strong> of a neural network, like the bricks of a Lego set, from convolutions to
+attention;</p></li>
+<li><p>to build, train and evaluate your own models in <strong>PyTorch</strong>;</p></li>
+<li><p>to apply them to images, sounds, text and generative tasks;</p></li>
+<li><p>to <strong>look inside</strong> trained networks and study them with controlled experiments;</p></li>
+<li><p>to use deep networks as <strong>tools and models in the study of the brain and behaviour</strong>, and to be careful
+about what such comparisons can and cannot tell us.</p></li>
+</ul>
+</section>
+<section id="is-this-book-for-you">
+<h2>Is this book for you?<a class="headerlink" href="#is-this-book-for-you" title="Link to this heading">#</a></h2>
+<p>You need <strong>basic Python</strong> (variables, loops, functions, classes). If you are new to Python, start with the
+<a class="reference internal" href="notebooks/python_course/beginners.html"><span class="std std-doc">Python course</span></a> at the end of the book. A little <strong>linear
+algebra</strong> (vectors and matrices) and a rough idea of what a derivative is will help. No previous deep
+learning experience and no powerful computer are required to get started.</p>
+</section>
+<section id="where-to-start">
+<h2>Where to start<a class="headerlink" href="#where-to-start" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p><strong><a class="reference internal" href="markdowns/environment_setup.html"><span class="std std-doc">Set up your environment</span></a></strong>, or run the notebooks in your browser
+with Google Colab.</p></li>
+<li><p><strong><a class="reference internal" href="notebooks/networks_building_blocks.html"><span class="std std-doc">Network’s Building Blocks</span></a></strong>: understand the bricks.</p></li>
+<li><p><strong><a class="reference internal" href="notebooks/quick_start.html"><span class="std std-doc">Quick Start: Shape Detective</span></a></strong>: draw your own dataset, train a
+network, and find out whether it really learned what you think it did.</p></li>
+</ol>
+<p>If you prefer to see a complete project first, start with the Quick Start and look up the bricks as you go.</p>
+</section>
+<section id="the-map-of-the-book">
+<h2>The map of the book<a class="headerlink" href="#the-map-of-the-book" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Part</p></th>
+<th class="head"><p>What is inside</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Prerequisites</strong></p></td>
+<td><p>setting up your environment</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Foundations</strong></p></td>
+<td><p><a class="reference internal" href="notebooks/networks_building_blocks.html"><span class="std std-doc">building blocks</span></a>, <a class="reference internal" href="notebooks/quick_start.html"><span class="std std-doc">quick start</span></a>, <a class="reference internal" href="notebooks/optimisation_learning.html"><span class="std std-doc">how learning works</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Applications</strong></p></td>
+<td><p><a class="reference internal" href="notebooks/vision.html"><span class="std std-doc">vision</span></a>, <a class="reference internal" href="notebooks/other_modalities.html"><span class="std std-doc">sound, text and multiple modalities</span></a>, <a class="reference internal" href="notebooks/generative_models.html"><span class="std std-doc">generative models</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Looking inside</strong></p></td>
+<td><p><a class="reference internal" href="notebooks/interpretation_techniques.html"><span class="std std-doc">interpretation techniques</span></a>, including activations, lesioning, linear probes and representational similarity analysis</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Beyond</strong></p></td>
+<td><p><a class="reference internal" href="notebooks/big_projects.html"><span class="std std-doc">working on bigger projects</span></a>, <a class="reference internal" href="notebooks/reinforcement_learning.html"><span class="std std-doc">reinforcement learning</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Practice</strong></p></td>
+<td><p>assignments, student projects and the Python course</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note admonition">
+<p class="admonition-title">A book in progress</p>
+<p>The book grows over time. <strong>Recently updated:</strong> the environment setup, the building blocks (with new pages
+on residual connections, embeddings, attention and combining the blocks) and the quick start.
+<strong>Planned:</strong> a chapter on recurrent neural networks, and a fuller treatment of reinforcement learning.</p>
+</div>
 <div class="admonition-play-with-notebooks admonition">
 <p class="admonition-title">Play with notebooks!</p>
-<p>The best way to master the material is through hands-on practice! Each Jupyter Notebook can be
-executed directly in Google Colab by clicking the <i class="fa fa-rocket"></i> icon
-at the top of the notebook. You can also access all materials in our
+<p>The best way to master the material is through hands-on practice! You can open the notebooks in Google
+Colab by clicking the <i class="fas fa-rocket"></i> icon at the top of the page. You can also access all
+materials in our
 <a class="reference external" href="https://github.com/DeepLearning-JupyterBook/deeplearning-jupyterbook.github.io">GitHub repository <i class="fab fa-github"></i></a>,
-which you can clone to run locally on your own computer.</p>
+which you can clone to run them on your own computer.</p>
+</div>
+<div class="tip admonition">
+<p class="admonition-title">A good way to study a notebook</p>
+<p>The tutorial notebooks share one structure: the goals (<strong>By the end of this notebook you can</strong>) at the
+top, then <strong>Test yourself</strong> and a <strong>Summary</strong> at the end.</p>
+<ol class="arabic simple">
+<li><p><strong>Predict</strong> what a cell will do before you run it.</p></li>
+<li><p><strong>Run</strong> it, and explain any difference from your prediction.</p></li>
+<li><p><strong>Change</strong> one thing and repeat.</p></li>
+<li><p>Answer the <strong>questions and exercises</strong> before opening the solutions.</p></li>
+</ol>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">Please give feedback!</p>
-<p>If you come across any issues, bugs, typos, or anything else, please let us know! You can report
-them through the <i class="fab fa-github"></i> <a class="reference external" href="https://github.com/DeepLearning-JupyterBook/deeplearning-jupyterbook.github.io/issues">issue tracker</a>
+<p>If you come across any issues, bugs, typos, confusing explanations or figures that could be better,
+please let us know! You can report them through the <i class="fab fa-github"></i>
+<a class="reference external" href="https://github.com/DeepLearning-JupyterBook/deeplearning-jupyterbook.github.io/issues">issue tracker</a>
 or simply click the <i class="fab fa-github"></i> icon at the top of any page and select
 “open issue”. We also welcome requests for new materials, and if you’d like to contribute,
 pull requests <i class="fa-regular fa-face-smile"></i> are highly appreciated.</p>
 </div>
+</section>
 <section id="table-of-contents">
 <h2>Table of contents<a class="headerlink" href="#table-of-contents" title="Link to this heading">#</a></h2>
 <div class="toctree-wrapper compound">
@@ -565,7 +700,7 @@ pull requests <i class="fa-regular fa-face-smile"></i> are highly appreciated.</
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Tutorials</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="notebooks/networks_building_blocks.html">1. Network’s Building Blocks</a></li>
-<li class="toctree-l1"><a class="reference internal" href="notebooks/quick_start.html">2. Quick Start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="notebooks/quick_start.html">2. Quick Start: Shape Detective</a></li>
 <li class="toctree-l1"><a class="reference internal" href="notebooks/optimisation_learning.html">3. Optimisation and Learning</a></li>
 <li class="toctree-l1"><a class="reference internal" href="notebooks/vision.html">4. Vision</a></li>
 <li class="toctree-l1"><a class="reference internal" href="notebooks/other_modalities.html">5. Other Modalities</a></li>
@@ -602,7 +737,7 @@ pull requests <i class="fa-regular fa-face-smile"></i> are highly appreciated.</
 <p>Below is a list of materials that can complement the course content.</p>
 <section id="python-tutorials">
 <h3>Python tutorials<a class="headerlink" href="#python-tutorials" title="Link to this heading">#</a></h3>
-<p>While the tutorials explain Python codes in great detail, familiarity with Python is required to
+<p>While the tutorials explain Python code in great detail, familiarity with Python is required to
 follow the course. Useful materials for inexperienced Python programmers:</p>
 <ol class="arabic simple">
 <li><p><a class="reference external" href="https://docs.python.org/3/tutorial/">The Python Tutorial</a></p></li>
@@ -612,11 +747,12 @@ follow the course. Useful materials for inexperienced Python programmers:</p>
 </section>
 <section id="recommended-resources">
 <h3>Recommended resources<a class="headerlink" href="#recommended-resources" title="Link to this heading">#</a></h3>
-<p>There are several online resources covering deep-learning theoretical and practical aspects:</p>
+<p>There are several online resources covering theoretical and practical aspects of deep learning:</p>
 <ol class="arabic simple">
 <li><p><a class="reference external" href="http://neuralnetworksanddeeplearning.com/">Neural Networks and Deep Learning</a></p></li>
 <li><p><a class="reference external" href="https://d2l.ai/index.html">Dive into Deep Learning</a></p></li>
 <li><p><a class="reference external" href="https://uvadlc-notebooks.readthedocs.io/en/latest/">UvA Deep Learning Tutorials</a></p></li>
+<li><p><a class="reference external" href="https://udlbook.github.io/udlbook/">Understanding Deep Learning</a></p></li>
 </ol>
 </section>
 </section>
@@ -668,15 +804,21 @@ follow the course. Useful materials for inexperienced Python programmers:</p>
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-you-will-learn">What you will learn</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#is-this-book-for-you">Is this book for you?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#where-to-start">Where to start</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-map-of-the-book">The map of the book</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#table-of-contents">Table of contents</a><ul class="nav section-nav flex-column">
 </ul>
 </li>
@@ -709,7 +851,7 @@ By Arash Akbarinia
 
   <p class="copyright">
     
-      © Copyright 2024.
+      © Copyright 2023-2026.
       <br/>
     
   </p>
@@ -733,8 +875,8 @@ By Arash Akbarinia
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

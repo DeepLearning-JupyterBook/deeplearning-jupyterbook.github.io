@@ -16,47 +16,56 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=36754332"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-BXYWD71FWS"></script>
     <script>
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
                 gtag('js', new Date());
                 gtag('config', 'G-BXYWD71FWS');
             </script>
@@ -66,11 +75,18 @@
     <script>
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
                 gtag('js', new Date());
                 gtag('config', 'G-BXYWD71FWS');
             </script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'markdowns/environment_setup';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="../_static/icon.png"/>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -78,34 +94,30 @@
     <link rel="prev" title="Welcome" href="../intro.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
       method="get">
@@ -113,7 +125,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -121,15 +132,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -138,7 +193,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -168,21 +224,17 @@
     
     
     <img src="../_static/logo.png" class="logo__image only-light" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>
-    <script>document.write(`<img src="../_static/logo.png" class="logo__image only-dark" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>`);</script>
+    <img src="../_static/logo.png" class="logo__image only-dark pst-js-only" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -206,9 +258,13 @@
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/linear.html">1.4. Linear Layer</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/normalisation.html">1.5. Normalisation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/dropout.html">1.6. Dropout</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../notebooks/residual.html">1.7. Residual (Skip) Connections</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../notebooks/embeddings.html">1.8. Embeddings and Positional Information</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../notebooks/attention.html">1.9. Attention</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../notebooks/putting_together.html">1.10. Putting the Blocks Together</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../notebooks/quick_start.html">2. Quick Start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notebooks/quick_start.html">2. Quick Start: Shape Detective</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../notebooks/optimisation_learning.html">3. Optimisation and Learning</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../notebooks/vision.html">4. Vision</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/image_classification.html">4.1. Image Classification</a></li>
@@ -300,9 +356,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -449,7 +510,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -463,25 +524,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -503,18 +556,21 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#operating-systems">Operating systems</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#windows">Windows</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#linux-and-macos">Linux and macOS</a></li>
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#option-a-google-colab">Option A: Google Colab</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#option-b-your-own-computer">Option B: Your own computer</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#before-you-start-your-operating-system">Before you start: your operating system</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-1-install-uv">Step 1: Install <code class="docutils literal notranslate"><span class="pre">uv</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-2-get-the-code">Step 2: Get the code</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-3-create-a-virtual-environment">Step 3: Create a virtual environment</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-4-install-the-packages">Step 4: Install the packages</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-5-check-that-everything-works">Step 5: Check that everything works</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#virtual-environment">Virtual environment</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#creation">Creation</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#activation">Activation</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#installing-packages">Installing packages</a></li>
-</ul>
-</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#using-an-editor">Using an editor</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#other-tools">Other tools</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#good-habits-for-your-own-projects">Good habits for your own projects</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#troubleshooting">Troubleshooting</a></li>
 </ul>
             </nav>
         </div>
@@ -528,117 +584,349 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="environment-setup">
 <h1>0. Environment Setup<a class="headerlink" href="#environment-setup" title="Link to this heading">#</a></h1>
-<p>To run deep learning code on your local computer, one needs to install different libraries. In this
-tutorial, we will see how to set up a deep learning environment.</p>
-<section id="operating-systems">
-<h2>Operating systems<a class="headerlink" href="#operating-systems" title="Link to this heading">#</a></h2>
-<p>In order to run the code on GPU, install the latest CUDA Driver for your native operating system.</p>
-<section id="windows">
-<h3>Windows<a class="headerlink" href="#windows" title="Link to this heading">#</a></h3>
-<p>If you’re a Windows user, install
-<a class="reference external" href="https://learn.microsoft.com/en-us/windows/wsl/install">The Windows Subsystem for Linux (WSL)</a>.</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>wsl --install
+<p>To run the notebooks of this book you need Python and a few libraries. There are two ways, and you can
+start with the first one today and move to the second one later.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p>Google Colab (in the browser)</p></th>
+<th class="head"><p>Your own computer</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Installation</p></td>
+<td><p>none</p></td>
+<td><p>about 15 minutes</p></td>
+</tr>
+<tr class="row-odd"><td><p>Good for</p></td>
+<td><p>the first weeks, trying things out</p></td>
+<td><p>larger projects, your own data and files</p></td>
+</tr>
+<tr class="row-even"><td><p>GPU</p></td>
+<td><p>free tier offers one when available, with usage limits</p></td>
+<td><p>only if your computer has a suitable one</p></td>
+</tr>
+<tr class="row-odd"><td><p>Your files</p></td>
+<td><p>the session is temporary</p></td>
+<td><p>stay with you</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tip admonition">
+<p class="admonition-title">You do not need a GPU to get started</p>
+<p>The <a class="reference internal" href="../notebooks/networks_building_blocks.html"><span class="std std-doc">building blocks</span></a> and the
+<a class="reference internal" href="../notebooks/quick_start.html"><span class="std std-doc">quick start</span></a> are designed to run on an ordinary laptop CPU. Later chapters,
+which train or download larger models, benefit a lot from a GPU.</p>
+</div>
+<section id="option-a-google-colab">
+<h2>Option A: Google Colab<a class="headerlink" href="#option-a-google-colab" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Open any notebook of this book.</p></li>
+<li><p>Click the <i class="fas fa-rocket"></i> icon at the top of the page and choose <strong>Colab</strong>.</p></li>
+<li><p>Sign in with a Google account, and run the cells with <code class="docutils literal notranslate"><span class="pre">Shift</span></code> + <code class="docutils literal notranslate"><span class="pre">Enter</span></code>.</p></li>
+</ol>
+<p>To use a GPU, select <strong>Runtime → Change runtime type</strong> and pick a GPU.</p>
+<p>The most important libraries (PyTorch, NumPy, matplotlib, OpenCV, scikit-image) are already installed in
+Colab. If one is missing, install it from a notebook cell:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%pip install &lt;package-name&gt;
 </pre></div>
 </div>
-<p>Follow the instructions and reboot your system.</p>
-<p>After that, you simply open the WLS terminal (the penguin icon).
-The first time you have to update all packages:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>sudo apt update &amp;&amp; upgrade
-</pre></div>
-</div>
-<p>Python is already installed in WSL.</p>
-<div class="error admonition">
-<p class="admonition-title">libgl error</p>
-<p>To use some of the computer vision libraries in WSL you need to install <code class="docutils literal notranslate"><span class="pre">libgl</span></code>:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>sudo apt install --yes libgl1-mesa-dev
-</pre></div>
-</div>
-</div>
-<div class="error admonition">
-<p class="admonition-title">CUDA error</p>
-<p>If your notebooks crash when calling the <code class="docutils literal notranslate"><span class="pre">cuda()</span></code> function and get this error:
-<code class="docutils literal notranslate"><span class="pre">Could</span> <span class="pre">not</span> <span class="pre">load</span> <span class="pre">library</span> <span class="pre">libcudnn_cnn_infer.so.8.</span></code> The solution is to add the library to
-<a class="reference external" href="https://discuss.pytorch.org/t/libcudnn-cnn-infer-so-8-library-can-not-found/164661"><em>.bashrc file</em></a>.</p>
-<p>Go to your file browser, navigate to <code class="docutils literal notranslate"><span class="pre">Linux/Ubuntu/home/&lt;user_name&gt;</span></code>, open the <code class="docutils literal notranslate"><span class="pre">.bashrc</span></code>file and add
-this line to the end of the file:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>export LD_LIBRARY_PATH=/usr/lib/wsl/lib:$LD_LIBRARY_PATH
-</pre></div>
-</div>
-<p>Restart all Ubuntu terminals and the issue should be resolved.</p>
+<div class="warning admonition">
+<p class="admonition-title">Save your work</p>
+<p>Changes to a notebook opened from this book are <strong>not</strong> saved automatically. Use
+<strong>File → Save a copy in Drive</strong>. Files that your code creates disappear when the session ends.</p>
 </div>
 </section>
-<section id="linux-and-macos">
-<h3>Linux and macOS<a class="headerlink" href="#linux-and-macos" title="Link to this heading">#</a></h3>
-<p>There are no extra preparations you need to do.</p>
+<hr class="docutils" />
+<section id="option-b-your-own-computer">
+<h2>Option B: Your own computer<a class="headerlink" href="#option-b-your-own-computer" title="Link to this heading">#</a></h2>
+<p>The steps are:</p>
+<ol class="arabic simple">
+<li><p><a class="reference internal" href="#install-uv">Install <code class="docutils literal notranslate"><span class="pre">uv</span></code></a>, a tool that manages Python and packages.</p></li>
+<li><p><a class="reference internal" href="#get-the-code">Download the book</a>.</p></li>
+<li><p><a class="reference internal" href="#create-env">Create a virtual environment</a>.</p></li>
+<li><p><a class="reference internal" href="#install-packages">Install the packages</a>.</p></li>
+<li><p><a class="reference internal" href="#check-install">Check that everything works</a>.</p></li>
+</ol>
+<section id="before-you-start-your-operating-system">
+<span id="operating-systems"></span><h3>Before you start: your operating system<a class="headerlink" href="#before-you-start-your-operating-system" title="Link to this heading">#</a></h3>
+<div class="sd-tab-set docutils">
+<input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-0-content" class="sd-tab-label" for="sd-tab-item-0">
+Windows</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content">
+<p>You can work <strong>directly in Windows</strong>: everything below works in <strong>PowerShell</strong>.</p>
+<p>An alternative is the
+<a class="reference external" href="https://learn.microsoft.com/en-us/windows/wsl/install">Windows Subsystem for Linux (WSL)</a>, a Linux system
+inside Windows. It is a good choice if you plan to work on Linux <a class="reference internal" href="server.html"><span class="std std-doc">servers</span></a> later. Open
+PowerShell as administrator, run <code class="docutils literal notranslate"><span class="pre">wsl</span> <span class="pre">--install</span></code>, restart, and then follow the <strong>Linux</strong> instructions
+inside the Ubuntu terminal.</p>
+</div>
+<input id="sd-tab-item-1" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-1-content" class="sd-tab-label" for="sd-tab-item-1">
+macOS</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content">
+<p>Open the <strong>Terminal</strong> app. Computers with <strong>Apple silicon</strong> (M1 and later) can use their GPU through
+PyTorch’s <code class="docutils literal notranslate"><span class="pre">mps</span></code> device.</p>
+<p>Recent PyTorch versions are <strong>not available for older Intel Macs</strong>. If you have one, we recommend Google
+Colab.</p>
+</div>
+<input id="sd-tab-item-2" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-2-content" class="sd-tab-label" for="sd-tab-item-2">
+Linux</label><div class="sd-tab-content docutils" id="sd-tab-item-2-content">
+<p>No special preparation is needed.</p>
+</div>
+</div>
+<div class="note admonition">
+<p class="admonition-title">Using an NVIDIA GPU</p>
+<p>You only need an up-to-date <strong>NVIDIA driver</strong>. You do <em>not</em> have to install the CUDA Toolkit separately:
+the PyTorch packages bring the CUDA libraries they need. With WSL, install the driver <strong>in Windows only</strong>,
+not inside Linux.</p>
+</div>
+</section>
+<section id="step-1-install-uv">
+<span id="install-uv"></span><h3>Step 1: Install <code class="docutils literal notranslate"><span class="pre">uv</span></code><a class="headerlink" href="#step-1-install-uv" title="Link to this heading">#</a></h3>
+<p><a class="reference external" href="https://docs.astral.sh/uv/"><code class="docutils literal notranslate"><span class="pre">uv</span></code></a> is a fast tool that installs Python versions, creates virtual
+environments and installs packages. It replaces several separate tools with one.</p>
+<div class="sd-tab-set docutils">
+<input checked="checked" id="sd-tab-item-3" name="sd-tab-set-1" type="radio">
+<label aria-controls="sd-tab-item-3-content" class="sd-tab-label" for="sd-tab-item-3">
+macOS and Linux</label><div class="sd-tab-content docutils" id="sd-tab-item-3-content">
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>curl -LsSf https://astral.sh/uv/install.sh | sh
+</pre></div>
+</div>
+</div>
+<input id="sd-tab-item-4" name="sd-tab-set-1" type="radio">
+<label aria-controls="sd-tab-item-4-content" class="sd-tab-label" for="sd-tab-item-4">
+Windows (PowerShell)</label><div class="sd-tab-content docutils" id="sd-tab-item-4-content">
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Close the terminal and open a new one</strong>, then check the installation with <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">--version</span></code>. Other ways to
+install it are listed in the <a class="reference external" href="https://docs.astral.sh/uv/getting-started/installation/">official instructions</a>.</p>
+</section>
+<section id="step-2-get-the-code">
+<span id="get-the-code"></span><h3>Step 2: Get the code<a class="headerlink" href="#step-2-get-the-code" title="Link to this heading">#</a></h3>
+<p>With <a class="reference external" href="https://git-scm.com/downloads">Git</a>:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>git clone https://github.com/DeepLearning-JupyterBook/deeplearning-jupyterbook.github.io.git
+cd deeplearning-jupyterbook.github.io
+</pre></div>
+</div>
+<p>Without Git, open the
+<a class="reference external" href="https://github.com/DeepLearning-JupyterBook/deeplearning-jupyterbook.github.io">repository</a>, click
+<strong>Code → Download ZIP</strong>, extract it, and move into the extracted folder in your terminal.</p>
+</section>
+<section id="step-3-create-a-virtual-environment">
+<span id="create-env"></span><h3>Step 3: Create a virtual environment<a class="headerlink" href="#step-3-create-a-virtual-environment" title="Link to this heading">#</a></h3>
+<p>A <strong>virtual environment</strong> is a folder with its own Python packages. It does not affect the rest of your
+system, each project can have its own, and if something breaks you can simply delete it and create a new
+one.</p>
+<div class="sd-tab-set docutils">
+<input checked="checked" id="sd-tab-item-5" name="sd-tab-set-2" type="radio">
+<label aria-controls="sd-tab-item-5-content" class="sd-tab-label" for="sd-tab-item-5">
+macOS and Linux</label><div class="sd-tab-content docutils" id="sd-tab-item-5-content">
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>uv venv ~/venvs/dlbook --python 3.12 --seed
+source ~/venvs/dlbook/bin/activate
+</pre></div>
+</div>
+</div>
+<input id="sd-tab-item-6" name="sd-tab-set-2" type="radio">
+<label aria-controls="sd-tab-item-6-content" class="sd-tab-label" for="sd-tab-item-6">
+Windows (PowerShell)</label><div class="sd-tab-content docutils" id="sd-tab-item-6-content">
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>uv venv $HOME\venvs\dlbook --python 3.12 --seed
+&amp; $HOME\venvs\dlbook\Scripts\Activate.ps1
+</pre></div>
+</div>
+<p>If PowerShell refuses to run the activation script, allow local scripts once with
+<code class="docutils literal notranslate"><span class="pre">Set-ExecutionPolicy</span> <span class="pre">-Scope</span> <span class="pre">CurrentUser</span> <span class="pre">RemoteSigned</span></code> and try again.</p>
+</div>
+</div>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">--python</span> <span class="pre">3.12</span></code> selects the Python version. If it is not on your computer, <code class="docutils literal notranslate"><span class="pre">uv</span></code> downloads it. The newest
+Python is not always supported by every library straight away, so it pays to choose the version yourself.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--seed</span></code> also puts <code class="docutils literal notranslate"><span class="pre">pip</span></code> into the environment.</p></li>
+</ul>
+<p>After activation your terminal shows <code class="docutils literal notranslate"><span class="pre">(dlbook)</span></code> at the start of the line. Leave the environment with
+<code class="docutils literal notranslate"><span class="pre">deactivate</span></code>.</p>
+<div class="important admonition">
+<p class="admonition-title">Activate it every time</p>
+<p>Activate the environment <strong>in every new terminal</strong> before you install packages or start Jupyter.
+Otherwise you are working in a different Python installation. You can activate the same environment in
+several terminals at once.</p>
+</div>
+<div class="warning admonition">
+<p class="admonition-title">Keep environments out of synced folders</p>
+<p>Do not create a virtual environment inside a Dropbox, OneDrive, Google Drive or iCloud folder. It contains
+thousands of files, only works on the computer that created it, and should never be committed to Git
+either. That is why we put it in <code class="docutils literal notranslate"><span class="pre">~/venvs</span></code>.</p>
+</div>
+</section>
+<section id="step-4-install-the-packages">
+<span id="install-packages"></span><h3>Step 4: Install the packages<a class="headerlink" href="#step-4-install-the-packages" title="Link to this heading">#</a></h3>
+<p>From the folder of the book, with the environment activated:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>uv pip install -r requirements.txt --torch-backend=auto
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">requirements.txt</span></code> lists the packages of this course. With <code class="docutils literal notranslate"><span class="pre">--torch-backend=auto</span></code>, <code class="docutils literal notranslate"><span class="pre">uv</span></code> looks at your
+graphics card and driver and installs the matching version of PyTorch (the CPU version if there is no
+supported GPU). If you want to choose yourself, replace <code class="docutils literal notranslate"><span class="pre">auto</span></code> with <code class="docutils literal notranslate"><span class="pre">cpu</span></code>, or use the selector on the
+<a class="reference external" href="https://pytorch.org/get-started/locally/">PyTorch website</a>. The download can be large, especially for
+the GPU version.</p>
+<p>To install another package later:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>uv pip install &lt;package-name&gt;
+</pre></div>
+</div>
+<p>A few later chapters need additional libraries. Their notebooks import them, so install them when you get
+there.</p>
+</section>
+<section id="step-5-check-that-everything-works">
+<span id="check-install"></span><h3>Step 5: Check that everything works<a class="headerlink" href="#step-5-check-that-everything-works" title="Link to this heading">#</a></h3>
+<p>Start JupyterLab:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>jupyter lab
+</pre></div>
+</div>
+<p>Your browser opens. Create a new notebook, and run:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>import torch, torchvision
+
+print("PyTorch     :", torch.__version__)
+print("torchvision :", torchvision.__version__)
+
+if torch.cuda.is_available():
+    print("GPU (CUDA)  :", torch.cuda.get_device_name(0))
+elif torch.backends.mps.is_available():
+    print("GPU (Apple silicon, mps)")
+else:
+    print("No GPU found, using the CPU. That is fine to get started.")
+
+x = torch.rand(3, 3)
+print(x @ x)
+</pre></div>
+</div>
+<p>If this prints the versions and a 3×3 matrix, you are ready. Open
+<a class="reference internal" href="../notebooks/networks_building_blocks.html"><span class="std std-doc">Network’s Building Blocks</span></a>!</p>
 </section>
 </section>
 <hr class="docutils" />
-<section id="virtual-environment">
-<h2>Virtual environment<a class="headerlink" href="#virtual-environment" title="Link to this heading">#</a></h2>
-<p>A virtual environment is a modular solution to install an independent set of packages for
-different purposes. A “virtual environment” is essentially a single folder that does not affect
-the whole system and can easily be deleted.</p>
-<p>To install a virtual environment with <code class="docutils literal notranslate"><span class="pre">pip</span></code>, you should follow
-<a class="reference external" href="https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/">the official installation guide</a>.</p>
-<p>Pip is a package-management system written in Python and is used to install and manage software
-packages. To install on your system:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>sudo apt install python3-pip
-</pre></div>
-</div>
-<p>Next, we install the virtual environment:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>python3 -m pip install --user venv
-</pre></div>
-</div>
-<section id="creation">
-<h3>Creation<a class="headerlink" href="#creation" title="Link to this heading">#</a></h3>
-<p>To create a virtual environment, you use the command <code class="docutils literal notranslate"><span class="pre">python3</span> <span class="pre">-m</span> <span class="pre">venv</span> <span class="pre">&lt;path_dir&gt;</span></code> where &lt;path_dir&gt;
-is the directory to install the virtual environment. For instance to create a virtual environment
-with the name “mbb” in the home directory:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>python3 -m venv ~/mbb
+<section id="using-an-editor">
+<h2>Using an editor<a class="headerlink" href="#using-an-editor" title="Link to this heading">#</a></h2>
+<p>You can also work with notebooks in <strong>VS Code</strong> (with its Python and Jupyter extensions) or in
+<strong>PyCharm</strong>. In both, you have to select the Python of your environment as the <em>interpreter</em> or <em>kernel</em>:</p>
+<ul class="simple">
+<li><p>macOS and Linux: <code class="docutils literal notranslate"><span class="pre">~/venvs/dlbook/bin/python</span></code></p></li>
+<li><p>Windows: <code class="docutils literal notranslate"><span class="pre">venvs\dlbook\Scripts\python.exe</span></code> in your home folder</p></li>
+</ul>
+<p>To make the environment show up by name in the list of Jupyter kernels, run this once while it is
+activated:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>python -m ipykernel install --user --name dlbook --display-name "Python (dlbook)"
 </pre></div>
 </div>
 </section>
-<section id="activation">
-<h3>Activation<a class="headerlink" href="#activation" title="Link to this heading">#</a></h3>
-<p>To access this environment, you should activate it in the terminal:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>source ~/mbb/bin/activate
+<section id="other-tools">
+<h2>Other tools<a class="headerlink" href="#other-tools" title="Link to this heading">#</a></h2>
+<p>You may meet these elsewhere. Pick <strong>one</strong> tool per environment and stick with it.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">The built-in way: venv and pip</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">Python comes with the <code class="docutils literal notranslate"><span class="pre">venv</span></code> module, so there is nothing extra to install. (On Ubuntu and Debian you may
+first need <code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">apt</span> <span class="pre">install</span> <span class="pre">python3-venv</span></code>.) On macOS and Linux:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>python3 -m venv ~/venvs/dlbook
+source ~/venvs/dlbook/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
 </pre></div>
 </div>
-<p>If activated successfully, you see on the left side of your terminal the name <code class="docutils literal notranslate"><span class="pre">(mbb)</span></code>.</p>
-<div class="important admonition">
-<p class="admonition-title">Important Note</p>
-<p>You must always remember to activate the virtual
-environment, for example, before installing any package with pip. Otherwise, it’s installing it in
-another environment.</p>
+<p class="sd-card-text">On Windows, use <code class="docutils literal notranslate"><span class="pre">py</span> <span class="pre">-m</span> <span class="pre">venv</span> <span class="pre">$HOME\venvs\dlbook</span></code> and the activation command shown above.</p>
+<p class="sd-card-text">This uses the Python version that is already installed. For a specific PyTorch build (CPU or a particular
+CUDA version), first run the command given by the
+<a class="reference external" href="https://pytorch.org/get-started/locally/">PyTorch selector</a>.</p>
+<p class="sd-card-text">See also the
+<a class="reference external" href="https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/">official packaging guide</a>.</p>
 </div>
-<p>Keep in mind that you can activate the same environment in multiple terminals. This is handy
-for installing packages in one terminal and using the environment in another terminal.</p>
-<p>A virtual environment can be deactivated by command:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>deactivate
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Conda</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><a class="reference external" href="https://docs.conda.io/">Conda</a> (for example through <a class="reference external" href="https://github.com/conda-forge/miniforge">Miniforge</a>)
+is common in research labs, and also handles non-Python software:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>conda create -n dlbook python=3.12
+conda activate dlbook
+python -m pip install -r requirements.txt
 </pre></div>
 </div>
+</div>
+</details></section>
+<section id="good-habits-for-your-own-projects">
+<h2>Good habits for your own projects<a class="headerlink" href="#good-habits-for-your-own-projects" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p><strong>One environment per project.</strong> Projects often need different versions.</p></li>
+<li><p><strong>Write down what you use</strong> in a <code class="docutils literal notranslate"><span class="pre">requirements.txt</span></code>, or manage the project with a <code class="docutils literal notranslate"><span class="pre">pyproject.toml</span></code> and a
+lock file (see <a class="reference external" href="https://docs.astral.sh/uv/guides/projects/">uv projects</a>). To record the exact versions
+that produced your results: <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">pip</span> <span class="pre">freeze</span> <span class="pre">&gt;</span> <span class="pre">requirements-lock.txt</span></code>.</p></li>
+<li><p><strong>Treat environments as disposable.</strong> Keep your code and your list of packages safe; the environment can
+always be rebuilt.</p></li>
+</ul>
 </section>
-<section id="installing-packages">
-<h3>Installing packages<a class="headerlink" href="#installing-packages" title="Link to this heading">#</a></h3>
-<p>Installing packages with pip is very easy. For instance, to install <code class="docutils literal notranslate"><span class="pre">jupyterlab</span></code>:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>pip install jupyterlab notebook
-</pre></div>
+<hr class="docutils" />
+<section id="troubleshooting">
+<h2>Troubleshooting<a class="headerlink" href="#troubleshooting" title="Link to this heading">#</a></h2>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">ModuleNotFoundError: No module named ‘X’</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">Either the package is not installed, or Jupyter is using a different environment. Run
+<code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">sys;</span> <span class="pre">print(sys.executable)</span></code> in a notebook: the path should point into <code class="docutils literal notranslate"><span class="pre">dlbook</span></code>. If it does, install
+the package. Sometimes the package has a different name from the module:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>import</p></th>
+<th class="head"><p>package to install</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">cv2</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">opencv-python-headless</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">skimage</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">scikit-image</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">sklearn</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">scikit-learn</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">PIL</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">pillow</span></code></p></td>
+</tr>
+</tbody>
+</table>
 </div>
-<p>To run the tutorial codes, we will use the PyTorch framework that can be installed:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>pip install torch torchvision torchaudio
-</pre></div>
 </div>
-<div class="error admonition">
-<p class="admonition-title">ImportError: No module named X</p>
-<p>Importantly, if you get an <code class="docutils literal notranslate"><span class="pre">ImportError:</span> <span class="pre">No</span> <span class="pre">module</span> <span class="pre">named</span> <span class="pre">X</span></code> in a Python script. The solution is
-often easy and correct pip installation commands can be found by googling.</p>
-<p>For instance <code class="docutils literal notranslate"><span class="pre">ImportError:</span> <span class="pre">No</span> <span class="pre">module</span> <span class="pre">named</span> <span class="pre">cv2</span></code> can be resolved by installing <code class="docutils literal notranslate"><span class="pre">opencv-python</span></code>:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>pip install opencv-python 
-</pre></div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Everything stopped working after an update of my operating system</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">A virtual environment depends on the Python installation it was created with. A system update can replace
+that Python, and then the environment no longer finds its packages. Delete the environment folder
+(<code class="docutils literal notranslate"><span class="pre">~/venvs/dlbook</span></code>) and repeat steps 3 and 4.</p>
 </div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">error: externally-managed-environment</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">You are trying to install packages into the Python of your operating system, which recent systems protect.
+Do not force it: activate your virtual environment first.</p>
 </div>
-</section>
-</section>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">My NVIDIA GPU is not found</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ol class="arabic simple">
+<li><p>Run <code class="docutils literal notranslate"><span class="pre">nvidia-smi</span></code> in a terminal. If it fails, install or update the NVIDIA driver.</p></li>
+<li><p>In Python, check <code class="docutils literal notranslate"><span class="pre">torch.__version__</span></code>. A version ending in <code class="docutils literal notranslate"><span class="pre">+cpu</span></code> is the CPU-only build. Reinstall it:
+<code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">pip</span> <span class="pre">install</span> <span class="pre">--reinstall</span> <span class="pre">torch</span> <span class="pre">torchvision</span> <span class="pre">--torch-backend=auto</span></code></p></li>
+</ol>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">ImportError: libGL.so.1 (Linux or WSL)</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">Some package installed the desktop version of OpenCV, which needs graphics libraries. Either install them
+(<code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">apt</span> <span class="pre">install</span> <span class="pre">libgl1</span></code>), or keep only the headless version of OpenCV, as in our <code class="docutils literal notranslate"><span class="pre">requirements.txt</span></code>.</p>
+</div>
+</details></section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -696,26 +984,31 @@ often easy and correct pip installation commands can be found by googling.</p>
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#operating-systems">Operating systems</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#windows">Windows</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#linux-and-macos">Linux and macOS</a></li>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#option-a-google-colab">Option A: Google Colab</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#option-b-your-own-computer">Option B: Your own computer</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#before-you-start-your-operating-system">Before you start: your operating system</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-1-install-uv">Step 1: Install <code class="docutils literal notranslate"><span class="pre">uv</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-2-get-the-code">Step 2: Get the code</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-3-create-a-virtual-environment">Step 3: Create a virtual environment</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-4-install-the-packages">Step 4: Install the packages</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-5-check-that-everything-works">Step 5: Check that everything works</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#virtual-environment">Virtual environment</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#creation">Creation</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#activation">Activation</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#installing-packages">Installing packages</a></li>
-</ul>
-</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#using-an-editor">Using an editor</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#other-tools">Other tools</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#good-habits-for-your-own-projects">Good habits for your own projects</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#troubleshooting">Troubleshooting</a></li>
 </ul>
   </nav></div>
 
@@ -740,7 +1033,7 @@ By Arash Akbarinia
 
   <p class="copyright">
     
-      © Copyright 2024.
+      © Copyright 2023-2026.
       <br/>
     
   </p>
@@ -764,8 +1057,8 @@ By Arash Akbarinia
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

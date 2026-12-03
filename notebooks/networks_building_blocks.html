@@ -16,47 +16,56 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=36754332"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-BXYWD71FWS"></script>
     <script>
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
                 gtag('js', new Date());
                 gtag('config', 'G-BXYWD71FWS');
             </script>
@@ -66,6 +75,12 @@
     <script>
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){ dataLayer.push(arguments); }
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'denied'
+                });
                 gtag('js', new Date());
                 gtag('config', 'G-BXYWD71FWS');
             </script>
@@ -73,6 +88,7 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks/networks_building_blocks';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="../_static/icon.png"/>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -80,34 +96,30 @@
     <link rel="prev" title="0. Environment Setup" href="../markdowns/environment_setup.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
       method="get">
@@ -115,7 +127,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -123,15 +134,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -140,7 +195,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -170,21 +226,17 @@
     
     
     <img src="../_static/logo.png" class="logo__image only-light" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>
-    <script>document.write(`<img src="../_static/logo.png" class="logo__image only-dark" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>`);</script>
+    <img src="../_static/logo.png" class="logo__image only-dark pst-js-only" alt="Deep Learning for Experimental Psychologists and Cognitive Neuroscientists - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -208,9 +260,13 @@
 <li class="toctree-l2"><a class="reference internal" href="linear.html">1.4. Linear Layer</a></li>
 <li class="toctree-l2"><a class="reference internal" href="normalisation.html">1.5. Normalisation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="dropout.html">1.6. Dropout</a></li>
+<li class="toctree-l2"><a class="reference internal" href="residual.html">1.7. Residual (Skip) Connections</a></li>
+<li class="toctree-l2"><a class="reference internal" href="embeddings.html">1.8. Embeddings and Positional Information</a></li>
+<li class="toctree-l2"><a class="reference internal" href="attention.html">1.9. Attention</a></li>
+<li class="toctree-l2"><a class="reference internal" href="putting_together.html">1.10. Putting the Blocks Together</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="quick_start.html">2. Quick Start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="quick_start.html">2. Quick Start: Shape Detective</a></li>
 <li class="toctree-l1"><a class="reference internal" href="optimisation_learning.html">3. Optimisation and Learning</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="vision.html">4. Vision</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="image_classification.html">4.1. Image Classification</a></li>
@@ -302,9 +358,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -482,7 +543,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -496,25 +557,19 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -530,6 +585,18 @@ document.write(`
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-bricks">The bricks</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-each-notebook-works">How each notebook works</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#test-yourself">Test yourself</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#references">References</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -541,9 +608,19 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="network-s-building-blocks">
 <h1>1. Network’s Building Blocks<a class="headerlink" href="#network-s-building-blocks" title="Link to this heading">#</a></h1>
-<p>A deep neural network is composed of multiple layers that perform both linear and nonlinear
-operations. Let’s take a look at the layers of <code class="docutils literal notranslate"><span class="pre">AlexNet</span></code> to see what makes up its architecture
-by printing them out:</p>
+<p>A deep neural network can look intimidating, with millions or even billions of parameters. Yet it is
+built from a <strong>small set of simple operations</strong>, repeated many times. Think of them as <strong>Lego bricks</strong>:
+once you understand each brick, you can read existing architectures and design your own.</p>
+<div class="tip admonition">
+<p class="admonition-title">By the end of this chapter you can</p>
+<ul class="simple">
+<li><p>explain what the most common layers do and why they are used;</p></li>
+<li><p>predict their output shapes and count their parameters;</p></li>
+<li><p>implement several of them yourself and check them against PyTorch;</p></li>
+<li><p>read the architecture of a CNN or a transformer, and build your own.</p></li>
+</ul>
+</div>
+<p>Let’s look inside a famous network, <code class="docutils literal notranslate"><span class="pre">AlexNet</span></code> (2012), by printing its layers:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">torchvision</span>
@@ -583,26 +660,160 @@ by printing them out:</p>
 </div>
 </div>
 </div>
-<p>We can observe that <code class="docutils literal notranslate"><span class="pre">AlexNet</span></code>’s architecture is made up of six different types of layers:</p>
+<p>This whole network is made of only six kinds of layers: <code class="docutils literal notranslate"><span class="pre">Conv2d</span></code>, <code class="docutils literal notranslate"><span class="pre">ReLU</span></code>, <code class="docutils literal notranslate"><span class="pre">MaxPool2d</span></code>,
+<code class="docutils literal notranslate"><span class="pre">AdaptiveAvgPool2d</span></code>, <code class="docutils literal notranslate"><span class="pre">Dropout</span></code> and <code class="docutils literal notranslate"><span class="pre">Linear</span></code>. Modern networks add a few more bricks, and this chapter
+covers them too.</p>
+<p><img alt="Stacks of building blocks for a convolutional network and for a transformer, with the number of the notebook that explains each block." src="../_images/lego_blocks.png" /></p>
+<section id="the-bricks">
+<h2>The bricks<a class="headerlink" href="#the-bricks" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p>Brick</p></th>
+<th class="head"><p>The question it answers</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1.1</p></td>
+<td><p><a class="reference internal" href="convolution.html"><span class="std std-doc">Convolution</span></a></p></td>
+<td><p><em>Is this local pattern here?</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>1.2</p></td>
+<td><p><a class="reference internal" href="activation_function.html"><span class="std std-doc">Activation functions</span></a></p></td>
+<td><p><em>How can a network do more than straight lines?</em></p></td>
+</tr>
+<tr class="row-even"><td><p>1.3</p></td>
+<td><p><a class="reference internal" href="pooling.html"><span class="std std-doc">Pooling</span></a></p></td>
+<td><p><em>How do we summarise and shrink?</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>1.4</p></td>
+<td><p><a class="reference internal" href="linear.html"><span class="std std-doc">Linear layer</span></a></p></td>
+<td><p><em>How do we combine all features into a decision?</em></p></td>
+</tr>
+<tr class="row-even"><td><p>1.5</p></td>
+<td><p><a class="reference internal" href="normalisation.html"><span class="std std-doc">Normalisation</span></a></p></td>
+<td><p><em>How do we keep the numbers well behaved?</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>1.6</p></td>
+<td><p><a class="reference internal" href="dropout.html"><span class="std std-doc">Dropout</span></a></p></td>
+<td><p><em>How do we discourage memorising?</em></p></td>
+</tr>
+<tr class="row-even"><td><p>1.7</p></td>
+<td><p><a class="reference internal" href="residual.html"><span class="std std-doc">Residual connections</span></a></p></td>
+<td><p><em>How can networks become very deep?</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>1.8</p></td>
+<td><p><a class="reference internal" href="embeddings.html"><span class="std std-doc">Embeddings</span></a></p></td>
+<td><p><em>How do words and image patches become numbers?</em></p></td>
+</tr>
+<tr class="row-even"><td><p>1.9</p></td>
+<td><p><a class="reference internal" href="attention.html"><span class="std std-doc">Attention</span></a></p></td>
+<td><p><em>Which other parts of the input matter right now?</em></p></td>
+</tr>
+<tr class="row-odd"><td><p>1.10</p></td>
+<td><p><a class="reference internal" href="putting_together.html"><span class="std std-doc">Putting the blocks together</span></a></p></td>
+<td><p><em>How do I build a whole network?</em></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Which ones do I need?</strong></p>
 <ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">Conv2d</span></code>: A convolutional layer that processes the input signal with a 2D kernel.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">ReLU</span></code>: An activation function that introduces non-linearity into the model.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">MaxPool2d</span></code>: A pooling layer that reduces the spatial dimensions of the feature maps.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">AdaptiveAvgPool2d</span></code>: A pooling layer that adjusts the output size, averaging spatial dimensions.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">Dropout</span></code>: A regularisation layer that helps prevent overfitting by randomly setting some activations to zero.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">Linear</span></code>: A fully connected layer that maps features to the output nodes.</p></li>
+<li><p>For <strong>convolutional networks</strong>: 1.1 to 1.7.</p></li>
+<li><p>For <strong>transformers</strong>: 1.2 and 1.4 to 1.9.</p></li>
+<li><p>Notebook 1.10 combines both.</p></li>
 </ul>
-<p>The goal of this chapter is to familiarise you with these basic operations that are common to all
-deep neural networks and show you how to use them to design your own architectures. In the
-following notebooks, we will explore these operations in detail:</p>
+</section>
+<section id="how-each-notebook-works">
+<h2>How each notebook works<a class="headerlink" href="#how-each-notebook-works" title="Link to this heading">#</a></h2>
+<p>All notebooks of this book’s tutorials follow the same structure, so you always know where to look:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Part</p></th>
+<th class="head"><p>What you find there</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Introduction</strong></p></td>
+<td><p>a picture of the idea and why it matters</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>By the end of this notebook you can</strong></p></td>
+<td><p>the goals: check them again when you finish</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>A link to the brain</strong></p></td>
+<td><p>where the idea meets neuroscience or psychology (in most notebooks)</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>0. Preparation</strong></p></td>
+<td><p>the libraries we import</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>1, 2, 3, …</strong></p></td>
+<td><p>small examples whose numbers you can follow, versions written from scratch and checked against PyTorch, and small experiments</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Exercises</strong></p></td>
+<td><p>longer hands-on tasks (in some notebooks)</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Test yourself</strong></p></td>
+<td><p>short questions, with answers hidden until you click</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Summary</strong></p></td>
+<td><p>the key points on one screen</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>References</strong></p></td>
+<td><p>a few articles or book chapters for further reading</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tip admonition">
+<p class="admonition-title">Learn by breaking things</p>
+<p>Open a notebook in Google Colab or on your computer, change one number, predict what will happen, and
+then run it. Wrong predictions are where you learn the most.</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">Help improve the figures</p>
+<p>The diagrams in this chapter are drawn by the Python scripts in
+<a class="reference external" href="https://github.com/DeepLearning-JupyterBook/deeplearning-jupyterbook.github.io/tree/master/tools/figures"><code class="docutils literal notranslate"><span class="pre">tools/figures</span></code></a>.
+If a picture confuses you, please open an issue, or improve the script and send a pull request.</p>
+</div>
+</section>
+<section id="test-yourself">
+<h2>Test yourself<a class="headerlink" href="#test-yourself" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Look at the printed AlexNet above. How many convolutional and how many linear layers does it have?</p></li>
+<li><p>Which of its layers have <strong>no</strong> learnable parameters?</p></li>
+<li><p>You want to build a transformer. Which notebooks of this chapter can you skip?</p></li>
+</ol>
+<details>
+<summary><b>Show the answers</b></summary>
+<ol class="arabic simple">
+<li><p>Five convolutional and three linear layers.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ReLU</span></code>, <code class="docutils literal notranslate"><span class="pre">MaxPool2d</span></code>, <code class="docutils literal notranslate"><span class="pre">AdaptiveAvgPool2d</span></code> and <code class="docutils literal notranslate"><span class="pre">Dropout</span></code>.</p></li>
+<li><p>Convolution (1.1) and pooling (1.3), although the patch embedding of a vision transformer <em>is</em> a
+convolution, as you will see in 1.8.</p></li>
+</ol>
+</details>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
 <ul class="simple">
-<li><p><a class="reference internal" href="convolution.html"><span class="std std-doc">Convolution</span></a></p></li>
-<li><p><a class="reference internal" href="activation_function.html"><span class="std std-doc">Activation function</span></a></p></li>
-<li><p><a class="reference internal" href="pooling.html"><span class="std std-doc">Pooling</span></a></p></li>
-<li><p><a class="reference internal" href="linear.html"><span class="std std-doc">Linear</span></a></p></li>
-<li><p><a class="reference internal" href="normalisation.html"><span class="std std-doc">Normalisation</span></a></p></li>
-<li><p><a class="reference internal" href="dropout.html"><span class="std std-doc">Dropout</span></a></p></li>
+<li><p>Deep networks are built from a <strong>small set of bricks</strong>, repeated many times
+(<a class="reference external" href="https://doi.org/10.1038/nature14539">LeCun et al., 2015</a>).</p></li>
+<li><p>CNNs mainly use convolution, activation, pooling, normalisation, residual connections and linear
+layers. Transformers mainly use embeddings, attention, linear layers, normalisation and residual
+connections.</p></li>
+<li><p>Understanding each brick lets you read any architecture, and design your own.</p></li>
+<li><p>Networks built from these bricks are also used as models of the brain (<a class="reference external" href="https://doi.org/10.1146/annurev-vision-082114-035447">Kriegeskorte, 2015</a>).</p></li>
 </ul>
+</section>
+<section id="references">
+<h2>References<a class="headerlink" href="#references" title="Link to this heading">#</a></h2>
+<p>If you want to go deeper:</p>
+<ul class="simple">
+<li><p>Prince, S. J. D. (2023). <em>Understanding Deep Learning</em>. MIT Press. A free textbook that covers every brick of this chapter. <a class="reference external" href="https://udlbook.github.io/udlbook/">link</a></p></li>
+<li><p>LeCun, Y., Bengio, Y., &amp; Hinton, G. (2015). Deep learning. <em>Nature</em>. <a class="reference external" href="https://doi.org/10.1038/nature14539">doi:10.1038/nature14539</a></p></li>
+<li><p>Kriegeskorte, N. (2015). Deep neural networks: A new framework for modeling biological vision and brain information processing. <em>Annual Review of Vision Science</em>. <a class="reference external" href="https://doi.org/10.1146/annurev-vision-082114-035447">doi:10.1146/annurev-vision-082114-035447</a></p></li>
+</ul>
+</section>
 <div class="toctree-wrapper compound">
 </div>
 </section>
@@ -662,6 +873,27 @@ following notebooks, we will explore these operations in detail:</p>
             
             
               
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-bricks">The bricks</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-each-notebook-works">How each notebook works</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#test-yourself">Test yourself</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#references">References</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
             
           </div>
           <footer class="bd-footer-content">
@@ -681,7 +913,7 @@ By Arash Akbarinia
 
   <p class="copyright">
     
-      © Copyright 2024.
+      © Copyright 2023-2026.
       <br/>
     
   </p>
@@ -705,8 +937,8 @@ By Arash Akbarinia
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
