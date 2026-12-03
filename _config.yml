@@ -4,7 +4,10 @@
 title: Deep Learning for Experimental Psychologists and Cognitive Neuroscientists
 author: Arash Akbarinia
 logo: logo.png
-copyright: "2024"  # Copyright year to be placed in the footer
+copyright: "2023-2026"  # Copyright year to be placed in the footer
+
+# Only build the pages listed in _toc.yml (this also ignores local virtual environments)
+only_build_toc_files: true
 
 # Force re-execution of notebooks on each build.
 # See https://jupyterbook.org/content/execute.html
@@ -15,6 +18,11 @@ execute:
 latex:
   latex_documents:
     targetname: book.tex
+
+# Show the repository's own copy of each figure in imgs/ (see _ext/local_images.py)
+sphinx:
+  local_extensions:
+    local_images: ./_ext/
 
 # Add a bibtex file so that we can create citations
 bibtex_bibfiles:

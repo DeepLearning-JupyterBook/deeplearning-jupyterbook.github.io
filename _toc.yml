@@ -17,6 +17,10 @@ parts:
       - file: notebooks/linear
       - file: notebooks/normalisation
       - file: notebooks/dropout
+      - file: notebooks/residual
+      - file: notebooks/embeddings
+      - file: notebooks/attention
+      - file: notebooks/putting_together
     - file: notebooks/quick_start
     - file: notebooks/optimisation_learning
     - file: notebooks/vision

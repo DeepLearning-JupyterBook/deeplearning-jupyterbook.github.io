@@ -1,3 +1,24 @@
-jupyter-book
-matplotlib
+# Packages for running the notebooks of this book.
+# Install (see markdowns/environment_setup.md):
+#   uv pip install -r requirements.txt --torch-backend=auto
+
+# deep learning
+torch
+torchvision
+
+# scientific Python and images
 numpy
+scipy
+matplotlib
+pandas
+seaborn
+scikit-learn
+scikit-image
+opencv-python-headless
+pillow
+requests
+
+# notebooks
+jupyterlab
+ipykernel
+ipywidgets

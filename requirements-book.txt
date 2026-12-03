@@ -1,0 +1,10 @@
+# Extra packages for BUILDING the book (authors and contributors only).
+#   uv pip install -r requirements.txt -r requirements-book.txt --torch-backend=auto
+#   jupyter-book build .
+#
+# Jupyter Book 2 is a complete rewrite with a different configuration format.
+# This book uses version 1, so do not remove the upper bound.
+jupyter-book>=1.0,<2
+
+# publishes _build/html to the gh-pages branch
+ghp-import
