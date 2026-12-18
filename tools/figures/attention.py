@@ -29,7 +29,7 @@ def self_attention():
         arrow(ax, (x - 1.0, 8.8), (x + 0.5, 10.7), colour=ORANGE)
         box(ax, x + 0.2, 10.7, 2, 1.3, "×", fc=WHITE, ec=MUTED, fontsize=15)
         arrow(ax, (x + 1.2, 12.0), (15 + (x - 15) * 0.12, 13.9))
-    box(ax, 10.5, 14, 9, 2, "weighted sum of values\n= new vector for “sat”", fc=GREEN_L,
+    box(ax, 9.5, 14, 11, 2, "weighted sum of values\n= new vector for “sat”", fc=GREEN_L,
         ec=GREEN, weight="bold", fontsize=11)
     text(ax, 26.3, 15.2, "attention weights =\nsoftmax of Q·K\n(they add up to 1)",
          colour=ORANGE, fontsize=10.5)

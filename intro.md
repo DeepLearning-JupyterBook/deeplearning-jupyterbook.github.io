@@ -51,7 +51,8 @@ If you prefer to see a complete project first, start with the Quick Start and lo
 ```{admonition} A book in progress
 :class: note
 The book grows over time. **Recently updated:** the environment setup, the building blocks (with new pages
-on residual connections, embeddings, attention and combining the blocks) and the quick start.
+on residual connections, embeddings, attention and combining the blocks), the quick start, and the
+chapter on optimisation and learning (gradients, learning rates, optimisers, initialisation and overfitting).
 **Planned:** a chapter on recurrent neural networks, and a fuller treatment of reinforcement learning.
 ```
 

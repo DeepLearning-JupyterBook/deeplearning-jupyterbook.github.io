@@ -21,19 +21,19 @@ def tower(ax, x, title, bricks, width=8, y0=1.2):
 
 
 def lego():
-    fig, ax = canvas(32, 16.3, unit=0.43)
-    tower(ax, 3, "A convolutional network", [
+    fig, ax = canvas(30, 16.3, unit=0.43, max_width=9.6)
+    tower(ax, 1.5, "A convolutional network", [
         ("convolution (1.1)", "conv"), ("normalisation (1.5)", "norm"),
         ("activation (1.2)", "act"), ("pooling (1.3)", "other"),
         ("⋮ repeat, with skips (1.7)", "other"), ("global pooling (1.3)", "other"),
-        ("dropout (1.6)", "other"), ("linear (1.4)", "linear")])
-    tower(ax, 20, "A vision / language transformer", [
+        ("dropout (1.6)", "other"), ("linear (1.4)", "linear")], width=11)
+    tower(ax, 15.5, "A vision / language transformer", [
         ("embeddings + positions (1.8)", "embed"), ("normalisation (1.5)", "norm"),
         ("attention (1.9)  + skip (1.7)", "attn"), ("normalisation (1.5)", "norm"),
         ("linear (1.4) → activation (1.2)", "linear"), ("linear (1.4)  + skip (1.7)", "linear"),
-        ("⋮ repeat", "other"), ("linear (1.4)", "linear")], width=10)
-    ax.plot([15.5, 15.5], [1, 16], color=GRID, lw=1)
-    text(ax, 16, 0.4, "orange: weighted sums (learned)    violet: non-linear mixing    "
+        ("⋮ repeat", "other"), ("linear (1.4)", "linear")], width=13)
+    ax.plot([14, 14], [1, 16], color=GRID, lw=1)
+    text(ax, 15, 0.4, "orange: weighted sums (learned)    violet: non-linear mixing    "
          "green: rescaling    blue: input", fontsize=10, colour=MUTED)
     save(fig, "building_blocks/overview/lego_blocks.png")
 

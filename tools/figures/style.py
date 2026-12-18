@@ -45,13 +45,13 @@ plt.rcParams.update({
 MAX_WIDTH_INCHES = 8.0   # a figure is shown about 7-8 inches wide on a page: keep text readable
 
 
-def canvas(width, height, unit=0.5):
+def canvas(width, height, unit=0.5, max_width=MAX_WIDTH_INCHES):
     """A blank drawing board measured in grid units (origin bottom-left).
 
     Wide boards are shrunk to MAX_WIDTH_INCHES while the font sizes stay the same,
     so the text is not tiny when the picture is scaled to the width of the page.
     """
-    unit = min(unit, MAX_WIDTH_INCHES / width)
+    unit = min(unit, max_width / width)
     fig = plt.figure(figsize=(width * unit, height * unit))
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, width)
